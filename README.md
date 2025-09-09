@@ -1,0 +1,1 @@
+closure definition and example
