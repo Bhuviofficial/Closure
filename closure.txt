@@ -1,0 +1,43 @@
+                                             CLOSURE
+
+                                        By Bhuvi G Sep 9, 2025
+
+Definition :
+
+=>A closure is like a special memory bubble that lets a function remember things even after it’s done doing its job. Imagine you have a cookie jar with a cookie inside. When you close the jar, the cookie doesn’t disappear — it’s still there for you later. Similarly, closures help programmers write code that can save and use information even after the code has finished running. This is super helpful because it allows us to make more flexible and powerful programs! 
+
+=> Closures are really handy in various programming situations. Here are some common use cases where closures shine: 
+1. Data Privacy: 
+Closures are great for creating private variables. You can use a closure to hide certain data inside a function, making it accessible only through specific methods. This way, you can control who can access or modify the data, which is crucial for secure and organised code.
+
+2. Callbacks:
+=> Closures are often used with callbacks. When you pass a function as an argument to another function (like in event handling or asynchronous operations), closures help maintain the context and data that the inner function needs to work correctly.
+
+3. Partial Application and Currying:
+=> Closures can be used to create functions that remember some arguments and can be later called with the remaining ones. This is useful for creating more flexible and reusable functions.
+
+4. Memoization:
+=> Closures can help cache the results of expensive function calls. You can store the results in the closure’s memory and return the cached result if the same input is provided again, saving processing time.
+
+5. Module Patterns: 
+=>Closures are used to create modular and organized code by encapsulating related functions and variables within a closure scope. This helps prevent naming collisions and exposes only what’s needed to the outside world.
+
+ 6. Timeouts and Intervals:
+=> When using timeouts or intervals in JavaScript, closures ensure that the correct values are used when the timer finally triggers. This is because the closure keeps the original context and data intact.
+
+
+Examples : 
+
+    function makeCounter() 
+     {
+  	   let count = 0;
+       return function() 
+         {
+  			 return count++;
+        }
+    }
+        let counter = makeCounter();
+        console.log(counter()); // output  0
+        console.log(counter()); // output  1
+        console.log(counter()); // output  2
+
